@@ -11,8 +11,8 @@ config_version=5
 [application]
 
 config/name="Stepping Stones"
-run/main_scene="res://Scenes/titlescreen.tscn"
-config/features=PackedStringArray("4.3", "C#", "Forward Plus")
+run/main_scene="uid://bxy7kglfd3sau"
+config/features=PackedStringArray("4.4", "Forward Plus")
 config/icon="res://Sprites/TileSprites/icon.svg"
 
 [autoload]
